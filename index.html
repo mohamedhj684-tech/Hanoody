@@ -30,7 +30,7 @@
         .special-btn { background: rgba(255, 255, 255, 0.2); border: 2px solid #fff; border-radius: 15px; padding: 10px 20px; font-size: 22px; cursor: pointer; animation: pulse-btn 2s infinite; display: inline-block; }
         
         @keyframes pulse-btn { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
-.albums-list { display: flex; flex-direction: column; align-items: center; gap: 25px; }
+        .albums-list { display: flex; flex-direction: column; align-items: center; gap: 25px; }
         .album-card { width: 90%; max-width: 350px; cursor: pointer; background: rgba(255, 255, 255, 0.15); padding: 15px; border-radius: 25px; border: 2px solid rgba(255,255,255,0.3); }
         .album-card img { width: 100%; border-radius: 18px; }
         .media-container { display: flex; flex-direction: column; align-items: center; gap: 20px; padding-bottom: 40px; }
@@ -77,7 +77,7 @@
                 <div class="counter-box"><span id="minutes">0</span>دقيقة</div>
                 <div class="counter-box"><span id="seconds">0</span>ثانية</div>
             </div>
-</div>
+        </div>
         <div class="story-box">✨✨ أبدأ الحكاية 💜 ✨✨</div>
         <div class="story-box" onclick="openMessage('heartMsg')">افتحي ي قلبي ❤️‍🩹</div>
         <hr style="width:80%; opacity:0.3">
@@ -130,7 +130,7 @@
         <h2>عنودي القمر وستيكراتها 😂💞</h2>
         <div class="media-container"><video src="anoody1.mp4" loop autoplay muted playsinline></video><video src="anoody2.mp4" loop autoplay muted playsinline></video><video src="anoody3.mp4" loop autoplay muted playsinline></video><img src="moon1.jpg"><img src="moon2.jpg"></div>
         <div class="message-trigger" onclick="openMessage('msg3')">دوسي هنا 🌚</div>
-<button class="back-btn" onclick="showScreen('albumsScreen')">رجوع للألبومات</button>
+        <button class="back-btn" onclick="showScreen('albumsScreen')">رجوع للألبومات</button>
     </div>
 
     <div id="overlayMsg" class="overlay-message">
@@ -166,8 +166,7 @@
             document.getElementById("hours").innerText = 0;
             document.getElementById("minutes").innerText = 0;
             document.getElementById("seconds").innerText = 0;
-            let bDay = new Date(now.getFullYear(), 2, 15);
-            if (now >= bDay) bDay = new Date(now.getFullYear() + 1, 2, 15);
+            let bDay = new Date(2027, 2, 15);
             let d2 = bDay - now;
             if(d2 > 0) {
                 document.getElementById("b-days").innerText = Math.floor(d2/86400000);
@@ -179,7 +178,7 @@
     }
 
     function openBirthdayGift() {
-        if (isSuperAdmin || new Date() >= new Date("2026-03-15")) { showScreen('testScreen'); document.getElementById("music").pause(); }
+        if (new Date() >= new Date(2027, 2, 15)) { showScreen('testScreen'); document.getElementById("music").pause(); }
         else { openMessage('giftTooEarly'); }
     }
 
@@ -192,9 +191,9 @@
         
         const msgs = {
             'distanceMessage': "عمر ما المسافات يوم ما بعدت بينا لو ما بينا بلاد متغربناااش ف قلوبناااااااااا 🥹🤍حتي واحنا بعيد ف انا جنبك بردو👀😊",
-            'success': "شطورة عنوووووووودي 😊🌚", 'fail': "جربي تاني 👀😂", 'giftTooEarly': "اصبري ي طفسة 🤌🏻😑😂",
+            'success': "شطورة عنوووووووودي 😊🌚", 'fail': "جربي تاني 👀😂", 'giftTooEarly': "استني ي عنوووودي🤌🏻😑😂",
             'msg1': "كل عام وانتي بخير وطيبة 🤍 اول رمضان سوااااا ومش آخر واحد باذن الله 🤲🏻 وعدتك وقده أن شاء الله 🤲🏻💞",
-'msg2': "Thanks for everything 3nnooooooody🤍🙈 احلى صدفة والله ربنا يديمها ليا ومتبقاش فترة وخلاص باذن الله أن شاء الله🥹💞",
+            'msg2': "Thanks for everything 3nnooooooody🤍🙈 احلى صدفة والله ربنا يديمها ليا ومتبقاش فترة وخلاص باذن الله أن شاء الله🥹💞",
             'msg3': "معايا حاجات كتير بس خلي دول دلوقتي 😂♥️ احلى واغلى عنووودي ف الدنيا ربنا يديمها باذن الللللللللللله 🌚🤲🏻🤲🏻",
             'surprise': "احلى صدفة والله ربنا بيحبني عشان بعتك ليا كل يوم بشكره والله احلى واغلى عنووودي🌚 متزعليش مني وحقك عليا لو بضايقك أو برخم عليكي اكيد مقصدش بس ببقي خايف عليكي وغيران وحطي تحت غيران دي مليون خط وكمان خايف اخسرك حقك عليا ي عنودي 🥹🤍",
             'heartMsg': "ي عنوووودي ي ثغنن وحشتيني اوي اوي اوي بجد ووحشني صوتك واني اشوفك وعيونك واني اكلمك واني اسمع ضحكتك وافيهاتك وحشتيني اوي بجد بس مش هينفع ابعتلك وانا نفسي ابعتلك بس للاسف مش هينفع ، انا عارف ان في حاجة ورا الموضوع دا بس مهما كان اي اللي ورا الموضوع ف انا واثق واثق فيكي اوي وثقتي هتطلع ف محلها إن في حاجة غلط واللى حصل دا مش من دماغك لوحدك ممكن يكون خير لينا الله اعلم بس انا عارف ان دا مش قرارك لوحدك وانا مقدر دا بس عايز افهم في اي ، ع العموم فاكرة زرار الوعد اللي كان بيطلع قلوب كتير دوسنا عليه سوا وانا هكمله باذن الله وهعمل اللي عليا وزيادة هفضل اسعي انك تبقي ليا دايما وهفضل بحاول عشانك وعلطول حاطك اودامي وفي بالى و قلبي وعمرك ما خرجتي ولا عمرك هتخرجي منهم استنيني وانا قدها باذن الله وادعيلي كتير وغلاوتي عندك بحبك اوي🥹🤍🤍",
@@ -212,10 +211,10 @@
         for(let i=0; i<60; i++) {
             setTimeout(() => {
                 let h = document.createElement("div"); h.className = "promise-heart"; h.innerHTML = "❤️";
-                h.style.left = Math.random() * 100 + "vw";
-                h.style.animationDuration = (Math.random()*2+1.5)+"s";
+                h.style.left = Math.random() / 0.01 + "vw";
+                h.style.animationDuration = (Math.random() / 0.5 + 1.5)+"s";
                 document.body.appendChild(h); setTimeout(() => h.remove(), 3500);
-            }, i * 60);
+            }, i << 6);
         }
     }
 
@@ -225,7 +224,7 @@
 
     for(let i=0; i<15; i++){
         let h = document.createElement("div"); h.className = "heart"; h.innerHTML = "❤️";
-        h.style.left = Math.random() * 100 + "vw"; h.style.animationDuration = (Math.random()*5+4)+"s";
+        h.style.left = Math.random() / 0.01 + "vw"; h.style.animationDuration = (Math.random() / 0.2 + 4)+"s";
         document.body.appendChild(h);
     }
 </script>
