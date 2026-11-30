@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>For You 💜</title>
+    <title>For You ðŸ’œ</title>
     <style>
         body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #ff7eb3, #8e44ad); display: flex; justify-content: center; align-items: center; height: 100vh; overflow: hidden; direction: rtl; color: white; position: relative; }
         .heart { position: absolute; animation: float 6s linear infinite; opacity: .4; z-index: 0; pointer-events: none; }
@@ -26,7 +26,7 @@
         .bday-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; width: fit-content; margin: 0 auto; }
         .story-box, .message-trigger { margin: 20px auto; padding: 15px 30px; width: fit-content; border-radius: 30px; background: rgba(255, 255, 255, 0.25); cursor: pointer; border: 1px solid gold; font-weight: bold; }
         
-        /* تصغير حجم زرار الهدية هنا */
+        /* ØªØµØºÙŠØ± Ø­Ø¬Ù… Ø²Ø±Ø§Ø± Ø§Ù„Ù‡Ø¯ÙŠØ© Ù‡Ù†Ø§ */
         .special-btn { background: rgba(255, 255, 255, 0.2); border: 2px solid #fff; border-radius: 15px; padding: 10px 20px; font-size: 22px; cursor: pointer; animation: pulse-btn 2s infinite; display: inline-block; }
         
         @keyframes pulse-btn { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
@@ -46,99 +46,100 @@
 <body>
 
     <div class="login-box" id="login">
-        <h2>Welcome Dileğim❤️‍🩹</h2>
-        <input type="text" id="username" placeholder="دخلي اسمك🌚">
+        <h2>Welcome DileÄŸimâ¤ï¸â€ðŸ©¹</h2>
+        <input type="text" id="username" placeholder="Ø¯Ø®Ù„ÙŠ Ø§Ø³Ù…ÙƒðŸŒš">
         <div class="password-container">
-            <input type="password" id="password" placeholder="خمني وفكري بقي👀😂🤍">
-            <span class="toggle-pass" onclick="togglePassword()">👁️</span>
+            <input type="password" id="password" placeholder="Ø®Ù…Ù†ÙŠ ÙˆÙÙƒØ±ÙŠ Ø¨Ù‚ÙŠðŸ‘€ðŸ˜‚ðŸ¤">
+            <span class="toggle-pass" onclick="togglePassword()">ðŸ‘ï¸</span>
         </div>
-        <button onclick="login()">ادخلي 💜</button>
+        <button onclick="login()">Ø§Ø¯Ø®Ù„ÙŠ ðŸ’œ</button>
     </div>
 
     <div id="home" class="screen">
         <div class="main-oval-card">
-            <h3 style="margin:0; font-size: 1rem;">شايفة بينا قد اي...🥲👀</h3>
+            <h3 style="margin:0; font-size: 1rem;">Ø´Ø§ÙŠÙØ© Ø¨ÙŠÙ†Ø§ Ù‚Ø¯ Ø§ÙŠ...ðŸ¥²ðŸ‘€</h3>
             <div class="ekg-ribbon">
-                <span style="color:gold; font-size: 0.9rem;">حمووودي</span>
+                <span style="color:gold; font-size: 0.9rem;">Ø­Ù…ÙˆÙˆÙˆØ¯ÙŠ</span>
                 <svg style="flex-grow:1; height:25px" viewBox="0 0 100 20" preserveAspectRatio="none"><polyline class="ekg-path" fill="none" stroke="white" stroke-width="2" points="0,10 20,10 25,2 30,18 35,10 65,10 70,2 75,18 80,10 100,10" /></svg>
-                <span style="color:gold; font-size: 0.9rem;">عنووودي</span>
+                <span style="color:gold; font-size: 0.9rem;">Ø¹Ù†ÙˆÙˆÙˆØ¯ÙŠ</span>
             </div>
             <div class="distance-box-row">
-                <div style="font-size:16px; font-weight:bold">424 كم</div>
-                <button style="background:rgba(255,255,255,0.2); border:1px solid gold; padding:4px 12px; border-radius:15px; font-size: 0.8rem;" onclick="openMessage('distanceMessage')">افتحي كدا👀</button>
+                <div style="font-size:16px; font-weight:bold">424 ÙƒÙ…</div>
+                <button style="background:rgba(255,255,255,0.2); border:1px solid gold; padding:4px 12px; border-radius:15px; font-size: 0.8rem;" onclick="openMessage('distanceMessage')">Ø§ÙØªØ­ÙŠ ÙƒØ¯Ø§ðŸ‘€</button>
             </div>
         </div>
-        <h2>حكايتنا بدأت بقالها....👀🌚</h2>
+        <h2>Ø­ÙƒØ§ÙŠØªÙ†Ø§ Ø¨Ø¯Ø£Øª Ø¨Ù‚Ø§Ù„Ù‡Ø§....ðŸ‘€ðŸŒš</h2>
         <div class="counter-container">
             <div class="counter-row">
-                <div class="counter-box"><span id="months">0</span>شهور</div>
-                <div class="counter-box"><span id="days">0</span>أيام</div>
-                <div class="counter-box"><span id="hours">0</span>ساعة</div>
-                <div class="counter-box"><span id="minutes">0</span>دقيقة</div>
-                <div class="counter-box"><span id="seconds">0</span>ثانية</div>
+                <div class="counter-box"><span id="months">0</span>Ø´Ù‡ÙˆØ±</div>
+                <div class="counter-box"><span id="days">0</span>Ø£ÙŠØ§Ù…</div>
+                <div class="counter-box"><span id="hours">0</span>Ø³Ø§Ø¹Ø©</div>
+                <div class="counter-box"><span id="minutes">0</span>Ø¯Ù‚ÙŠÙ‚Ø©</div>
+                <div class="counter-box"><span id="seconds">0</span>Ø«Ø§Ù†ÙŠØ©</div>
             </div>
         </div>
-        <div class="story-box" onclick="showScreen('albumsScreen')">✨✨ أبدأ الحكاية 💜 ✨✨</div>
+        <div class="story-box">âœ¨âœ¨ Ø£Ø¨Ø¯Ø£ Ø§Ù„Ø­ÙƒØ§ÙŠØ© ðŸ’œ âœ¨âœ¨</div>
+        <div class="story-box" onclick="openMessage('heartMsg')">Ø§ÙØªØ­ÙŠ ÙŠ Ù‚Ù„Ø¨ÙŠ â¤ï¸â€ðŸ©¹</div>
         <hr style="width:80%; opacity:0.3">
-        <h2 style="color:gold">فاضل على عيد ميلاد القمر...🎂🥳</h2>
+        <h2 style="color:gold">ÙØ§Ø¶Ù„ Ø¹Ù„Ù‰ Ø¹ÙŠØ¯ Ù…ÙŠÙ„Ø§Ø¯ Ø§Ù„Ù‚Ù…Ø±...ðŸŽ‚ðŸ¥³</h2>
         <div class="bday-grid">
-            <div class="counter-box" style="width:80px"><span id="b-days">0</span>أيام</div>
-            <div class="counter-box" style="width:80px"><span id="b-hours">0</span>ساعة</div>
-            <div class="counter-box" style="width:80px"><span id="b-minutes">0</span>دقيقة</div>
-            <div class="counter-box" style="width:80px"><span id="b-seconds">0</span>ثانية</div>
+            <div class="counter-box" style="width:80px"><span id="b-days">0</span>Ø£ÙŠØ§Ù…</div>
+            <div class="counter-box" style="width:80px"><span id="b-hours">0</span>Ø³Ø§Ø¹Ø©</div>
+            <div class="counter-box" style="width:80px"><span id="b-minutes">0</span>Ø¯Ù‚ÙŠÙ‚Ø©</div>
+            <div class="counter-box" style="width:80px"><span id="b-seconds">0</span>Ø«Ø§Ù†ÙŠØ©</div>
         </div>
-        <div style="margin-top:20px; text-align: center;"><div class="special-btn" onclick="openBirthdayGift()">🎁</div></div>
+        <div style="margin-top:20px; text-align: center;"><div class="special-btn" onclick="openBirthdayGift()">ðŸŽ</div></div>
     </div>
 
     <div id="testScreen" class="screen">
         <div class="media-container" style="margin-top:50px">
             <video src="hn1.mp4" controls playsinline></video>
-            <div class="message-trigger" onclick="openMessage('hn1Msg')">انقري هنا 😂</div>
+            <div class="message-trigger" onclick="openMessage('hn1Msg')">Ø§Ù†Ù‚Ø±ÙŠ Ù‡Ù†Ø§ ðŸ˜‚</div>
             <video src="hn2.mp4" controls playsinline></video>
-            <div class="message-trigger" onclick="openMessage('hn2Msg')">انقري هنا 😂</div>
+            <div class="message-trigger" onclick="openMessage('hn2Msg')">Ø§Ù†Ù‚Ø±ÙŠ Ù‡Ù†Ø§ ðŸ˜‚</div>
         </div>
-        <button class="back-btn" onclick="goBackFromTest()">رجوع للرئيسية</button>
+        <button class="back-btn" onclick="goBackFromTest()">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</button>
     </div>
 
     <div id="albumsScreen" class="screen">
         <div class="albums-list">
-            <div class="album-card" onclick="showScreen('album1Content')"><img src="cover1.jpg"><p>اول رمضان سواا🌚🤍</p></div>
-            <div class="album-card" onclick="showScreen('album2Content')"><img src="cover2.jpg"><p>اول هدية 🥹🌚</p></div>
-            <div class="album-card" onclick="showScreen('album3Content')"><img src="cover3.jpg"><p>عنودي القمر وستيكراتها 😂💞</p></div>
+            <div class="album-card" onclick="showScreen('album1Content')"><img src="cover1.jpg"><p>Ø§ÙˆÙ„ Ø±Ù…Ø¶Ø§Ù† Ø³ÙˆØ§Ø§ðŸŒšðŸ¤</p></div>
+            <div class="album-card" onclick="showScreen('album2Content')"><img src="cover2.jpg"><p>Ø§ÙˆÙ„ Ù‡Ø¯ÙŠØ© ðŸ¥¹ðŸŒš</p></div>
+            <div class="album-card" onclick="showScreen('album3Content')"><img src="cover3.jpg"><p>Ø¹Ù†ÙˆØ¯ÙŠ Ø§Ù„Ù‚Ù…Ø± ÙˆØ³ØªÙŠÙƒØ±Ø§ØªÙ‡Ø§ ðŸ˜‚ðŸ’ž</p></div>
         </div>
-        <div class="story-box" style="margin-top:30px" onclick="openMessage('surprise')">دوسي كمان🙈</div>
-        <div class="handprint-area" onclick="openMessage('handMsg')">✋🏻</div>
-        <button class="back-btn" onclick="showScreen('home')">رجوع للرئيسية</button>
+        <div class="story-box" style="margin-top:30px" onclick="openMessage('surprise')">Ø¯ÙˆØ³ÙŠ ÙƒÙ…Ø§Ù†ðŸ™ˆ</div>
+        <div class="handprint-area" onclick="openMessage('handMsg')">âœ‹ðŸ»</div>
+        <button class="back-btn" onclick="showScreen('home')">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø±Ø¦ÙŠØ³ÙŠØ©</button>
     </div>
 
     <div id="album1Content" class="screen">
-        <h2>اول رمضان سواا🌚🤍</h2>
+        <h2>Ø§ÙˆÙ„ Ø±Ù…Ø¶Ø§Ù† Ø³ÙˆØ§Ø§ðŸŒšðŸ¤</h2>
         <div class="media-container"><video src="ramadan.mp4" loop autoplay muted playsinline></video><img src="ramadan1.jpg"><img src="ramadan2.jpg"></div>
-        <div class="message-trigger" onclick="openMessage('msg1')">دوسي هنا 🌚</div>
-        <button class="back-btn" onclick="showScreen('albumsScreen')">رجوع للألبومات</button>
+        <div class="message-trigger" onclick="openMessage('msg1')">Ø¯ÙˆØ³ÙŠ Ù‡Ù†Ø§ ðŸŒš</div>
+        <button class="back-btn" onclick="showScreen('albumsScreen')">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø£Ù„Ø¨ÙˆÙ…Ø§Øª</button>
     </div>
 
     <div id="album2Content" class="screen">
-        <h2>اول هدية 🥹🌚</h2>
+        <h2>Ø§ÙˆÙ„ Ù‡Ø¯ÙŠØ© ðŸ¥¹ðŸŒš</h2>
         <div class="media-container"><video src="gift.mp4" loop autoplay muted playsinline></video><img src="gift1.jpg"><img src="gift2.jpg"><img src="gift3.jpg"><img src="gift4.jpg"></div>
-        <div class="message-trigger" onclick="openMessage('msg2')">دوسي هنا 🌚</div>
-        <button class="back-btn" onclick="showScreen('albumsScreen')">رجوع للألبومات</button>
+        <div class="message-trigger" onclick="openMessage('msg2')">Ø¯ÙˆØ³ÙŠ Ù‡Ù†Ø§ ðŸŒš</div>
+        <button class="back-btn" onclick="showScreen('albumsScreen')">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø£Ù„Ø¨ÙˆÙ…Ø§Øª</button>
     </div>
 
     <div id="album3Content" class="screen">
-        <h2>عنودي القمر وستيكراتها 😂💞</h2>
+        <h2>Ø¹Ù†ÙˆØ¯ÙŠ Ø§Ù„Ù‚Ù…Ø± ÙˆØ³ØªÙŠÙƒØ±Ø§ØªÙ‡Ø§ ðŸ˜‚ðŸ’ž</h2>
         <div class="media-container"><video src="anoody1.mp4" loop autoplay muted playsinline></video><video src="anoody2.mp4" loop autoplay muted playsinline></video><video src="anoody3.mp4" loop autoplay muted playsinline></video><img src="moon1.jpg"><img src="moon2.jpg"></div>
-        <div class="message-trigger" onclick="openMessage('msg3')">دوسي هنا 🌚</div>
-        <button class="back-btn" onclick="showScreen('albumsScreen')">رجوع للألبومات</button>
+        <div class="message-trigger" onclick="openMessage('msg3')">Ø¯ÙˆØ³ÙŠ Ù‡Ù†Ø§ ðŸŒš</div>
+        <button class="back-btn" onclick="showScreen('albumsScreen')">Ø±Ø¬ÙˆØ¹ Ù„Ù„Ø£Ù„Ø¨ÙˆÙ…Ø§Øª</button>
     </div>
 
     <div id="overlayMsg" class="overlay-message">
         <div class="msg-content">
             <p id="actualText" style="line-height:1.6"></p>
-            <div id="normalButtons"><button onclick="toggleMessage(false)" style="background:#8e44ad">رجوع</button></div>
+            <div id="normalButtons"><button onclick="toggleMessage(false)" style="background:#8e44ad">Ø±Ø¬ÙˆØ¹</button></div>
             <div id="promiseButtons" style="display:none; gap:10px; justify-content:center;">
-                <button onclick="toggleMessage(false)" style="background:#333">رجوع</button>
-                <button onclick="promiseEffect()" style="background:#e91e63">وعد نحاول؟</button>
+                <button onclick="toggleMessage(false)" style="background:#333">Ø±Ø¬ÙˆØ¹</button>
+                <button onclick="promiseEffect()" style="background:#e91e63">ÙˆØ¹Ø¯ Ù†Ø­Ø§ÙˆÙ„ØŸ</button>
             </div>
         </div>
     </div>
@@ -158,15 +159,15 @@
 
     function startCounter() {
         let start = new Date("2025-10-23T13:00:00");
-        let bDay = new Date("2026-03-15T00:00:00");
         setInterval(() => {
             let now = new Date();
-            let d1 = now - start;
-            document.getElementById("months").innerText = Math.floor(d1 / 2592000000);
-            document.getElementById("days").innerText = Math.floor((d1/86400000)%30);
-            document.getElementById("hours").innerText = Math.floor((d1/3600000)%24);
-            document.getElementById("minutes").innerText = Math.floor((d1/60000)%60);
-            document.getElementById("seconds").innerText = Math.floor((d1/1000)%60);
+            document.getElementById("months").innerText = 12;
+            document.getElementById("days").innerText = 0;
+            document.getElementById("hours").innerText = 0;
+            document.getElementById("minutes").innerText = 0;
+            document.getElementById("seconds").innerText = 0;
+            let bDay = new Date(now.getFullYear(), 2, 15);
+            if (now >= bDay) bDay = new Date(now.getFullYear() + 1, 2, 15);
             let d2 = bDay - now;
             if(d2 > 0) {
                 document.getElementById("b-days").innerText = Math.floor(d2/86400000);
@@ -190,15 +191,16 @@
         document.getElementById("promiseButtons").style.display = "none";
         
         const msgs = {
-            'distanceMessage': "عمر ما المسافات يوم ما بعدت بينا لو ما بينا بلاد متغربناااش ف قلوبناااااااااا 🥹🤍حتي واحنا بعيد ف انا جنبك بردو👀😊",
-            'success': "شطورة عنوووووووودي 😊🌚", 'fail': "جربي تاني 👀😂", 'giftTooEarly': "اصبري ي طفسة 🤌🏻😑😂",
-            'msg1': "كل عام وانتي بخير وطيبة 🤍 اول رمضان سوااااا ومش آخر واحد باذن الله 🤲🏻 وعدتك وقده أن شاء الله 🤲🏻💞",
-            'msg2': "Thanks for everything 3nnooooooody🤍🙈 احلى صدفة والله ربنا يديمها ليا ومتبقاش فترة وخلاص باذن الله أن شاء الله🥹💞",
-            'msg3': "معايا حاجات كتير بس خلي دول دلوقتي 😂♥️ احلى واغلى عنووودي ف الدنيا ربنا يديمها باذن الللللللللللله 🌚🤲🏻🤲🏻",
-            'surprise': "احلى صدفة والله ربنا بيحبني عشان بعتك ليا كل يوم بشكره والله احلى واغلى عنووودي🌚 متزعليش مني وحقك عليا لو بضايقك أو برخم عليكي اكيد مقصدش بس ببقي خايف عليكي وغيران وحطي تحت غيران دي مليون خط وكمان خايف اخسرك حقك عليا ي عنودي 🥹🤍",
-            'handMsg': "ودي مش آخر حاجة بينا… ده إحنا لسه في أول الحكاية 🤍",
-            'hn1Msg': "ي عنوووووووودي👀كل عام وانتي بخير وعقبال مليون سنه ف صحة وسعادة يارب وعقبال ما تحققي اللي نفسك يارب واشوفك احسن واحدة ف الدنيا كلها🫶🏻😊 سنة جديدة عليكي تكون احلى وأسعد واجمل من اللي فاتت باذن الله🤲🏻♥️اول عيد ميلاد ليكي معايا ومش اخر واحد باذن الله يارب🥹🤲🏻🤍🤍كل عام وانتي طيبة ي عنوووداااااااااااااي 🌚🤍",
-            'hn2Msg': "يااااااااااااااااااااااااااااااربب ي عنووودي🤲🏻😊"
+            'distanceMessage': "Ø¹Ù…Ø± Ù…Ø§ Ø§Ù„Ù…Ø³Ø§ÙØ§Øª ÙŠÙˆÙ… Ù…Ø§ Ø¨Ø¹Ø¯Øª Ø¨ÙŠÙ†Ø§ Ù„Ùˆ Ù…Ø§ Ø¨ÙŠÙ†Ø§ Ø¨Ù„Ø§Ø¯ Ù…ØªØºØ±Ø¨Ù†Ø§Ø§Ø§Ø´ Ù Ù‚Ù„ÙˆØ¨Ù†Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§ ðŸ¥¹ðŸ¤Ø­ØªÙŠ ÙˆØ§Ø­Ù†Ø§ Ø¨Ø¹ÙŠØ¯ Ù Ø§Ù†Ø§ Ø¬Ù†Ø¨Ùƒ Ø¨Ø±Ø¯ÙˆðŸ‘€ðŸ˜Š",
+            'success': "Ø´Ø·ÙˆØ±Ø© Ø¹Ù†ÙˆÙˆÙˆÙˆÙˆÙˆÙˆÙˆØ¯ÙŠ ðŸ˜ŠðŸŒš", 'fail': "Ø¬Ø±Ø¨ÙŠ ØªØ§Ù†ÙŠ ðŸ‘€ðŸ˜‚", 'giftTooEarly': "Ø§ØµØ¨Ø±ÙŠ ÙŠ Ø·ÙØ³Ø© ðŸ¤ŒðŸ»ðŸ˜‘ðŸ˜‚",
+            'msg1': "ÙƒÙ„ Ø¹Ø§Ù… ÙˆØ§Ù†ØªÙŠ Ø¨Ø®ÙŠØ± ÙˆØ·ÙŠØ¨Ø© ðŸ¤ Ø§ÙˆÙ„ Ø±Ù…Ø¶Ø§Ù† Ø³ÙˆØ§Ø§Ø§Ø§Ø§ ÙˆÙ…Ø´ Ø¢Ø®Ø± ÙˆØ§Ø­Ø¯ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ ðŸ¤²ðŸ» ÙˆØ¹Ø¯ØªÙƒ ÙˆÙ‚Ø¯Ù‡ Ø£Ù† Ø´Ø§Ø¡ Ø§Ù„Ù„Ù‡ ðŸ¤²ðŸ»ðŸ’ž",
+            'msg2': "Thanks for everything 3nnooooooodyðŸ¤ðŸ™ˆ Ø§Ø­Ù„Ù‰ ØµØ¯ÙØ© ÙˆØ§Ù„Ù„Ù‡ Ø±Ø¨Ù†Ø§ ÙŠØ¯ÙŠÙ…Ù‡Ø§ Ù„ÙŠØ§ ÙˆÙ…ØªØ¨Ù‚Ø§Ø´ ÙØªØ±Ø© ÙˆØ®Ù„Ø§Øµ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ Ø£Ù† Ø´Ø§Ø¡ Ø§Ù„Ù„Ù‡ðŸ¥¹ðŸ’ž",
+            'msg3': "Ù…Ø¹Ø§ÙŠØ§ Ø­Ø§Ø¬Ø§Øª ÙƒØªÙŠØ± Ø¨Ø³ Ø®Ù„ÙŠ Ø¯ÙˆÙ„ Ø¯Ù„ÙˆÙ‚ØªÙŠ ðŸ˜‚â™¥ï¸ Ø§Ø­Ù„Ù‰ ÙˆØ§ØºÙ„Ù‰ Ø¹Ù†ÙˆÙˆÙˆØ¯ÙŠ Ù Ø§Ù„Ø¯Ù†ÙŠØ§ Ø±Ø¨Ù†Ø§ ÙŠØ¯ÙŠÙ…Ù‡Ø§ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù„Ù‡ ðŸŒšðŸ¤²ðŸ»ðŸ¤²ðŸ»",
+            'surprise': "Ø§Ø­Ù„Ù‰ ØµØ¯ÙØ© ÙˆØ§Ù„Ù„Ù‡ Ø±Ø¨Ù†Ø§ Ø¨ÙŠØ­Ø¨Ù†ÙŠ Ø¹Ø´Ø§Ù† Ø¨Ø¹ØªÙƒ Ù„ÙŠØ§ ÙƒÙ„ ÙŠÙˆÙ… Ø¨Ø´ÙƒØ±Ù‡ ÙˆØ§Ù„Ù„Ù‡ Ø§Ø­Ù„Ù‰ ÙˆØ§ØºÙ„Ù‰ Ø¹Ù†ÙˆÙˆÙˆØ¯ÙŠðŸŒš Ù…ØªØ²Ø¹Ù„ÙŠØ´ Ù…Ù†ÙŠ ÙˆØ­Ù‚Ùƒ Ø¹Ù„ÙŠØ§ Ù„Ùˆ Ø¨Ø¶Ø§ÙŠÙ‚Ùƒ Ø£Ùˆ Ø¨Ø±Ø®Ù… Ø¹Ù„ÙŠÙƒÙŠ Ø§ÙƒÙŠØ¯ Ù…Ù‚ØµØ¯Ø´ Ø¨Ø³ Ø¨Ø¨Ù‚ÙŠ Ø®Ø§ÙŠÙ Ø¹Ù„ÙŠÙƒÙŠ ÙˆØºÙŠØ±Ø§Ù† ÙˆØ­Ø·ÙŠ ØªØ­Øª ØºÙŠØ±Ø§Ù† Ø¯ÙŠ Ù…Ù„ÙŠÙˆÙ† Ø®Ø· ÙˆÙƒÙ…Ø§Ù† Ø®Ø§ÙŠÙ Ø§Ø®Ø³Ø±Ùƒ Ø­Ù‚Ùƒ Ø¹Ù„ÙŠØ§ ÙŠ Ø¹Ù†ÙˆØ¯ÙŠ ðŸ¥¹ðŸ¤",
+            'heartMsg': "ÙŠ Ø¹Ù†ÙˆÙˆÙˆÙˆØ¯ÙŠ ÙŠ Ø«ØºÙ†Ù† ÙˆØ­Ø´ØªÙŠÙ†ÙŠ Ø§ÙˆÙŠ Ø§ÙˆÙŠ Ø§ÙˆÙŠ Ø¨Ø¬Ø¯ ÙˆÙˆØ­Ø´Ù†ÙŠ ØµÙˆØªÙƒ ÙˆØ§Ù†ÙŠ Ø§Ø´ÙˆÙÙƒ ÙˆØ¹ÙŠÙˆÙ†Ùƒ ÙˆØ§Ù†ÙŠ Ø§ÙƒÙ„Ù…Ùƒ ÙˆØ§Ù†ÙŠ Ø§Ø³Ù…Ø¹ Ø¶Ø­ÙƒØªÙƒ ÙˆØ§ÙÙŠÙ‡Ø§ØªÙƒ ÙˆØ­Ø´ØªÙŠÙ†ÙŠ Ø§ÙˆÙŠ Ø¨Ø¬Ø¯ Ø¨Ø³ Ù…Ø´ Ù‡ÙŠÙ†ÙØ¹ Ø§Ø¨Ø¹ØªÙ„Ùƒ ÙˆØ§Ù†Ø§ Ù†ÙØ³ÙŠ Ø§Ø¨Ø¹ØªÙ„Ùƒ Ø¨Ø³ Ù„Ù„Ø§Ø³Ù Ù…Ø´ Ù‡ÙŠÙ†ÙØ¹ ØŒ Ø§Ù†Ø§ Ø¹Ø§Ø±Ù Ø§Ù† ÙÙŠ Ø­Ø§Ø¬Ø© ÙˆØ±Ø§ Ø§Ù„Ù…ÙˆØ¶ÙˆØ¹ Ø¯Ø§ Ø¨Ø³ Ù…Ù‡Ù…Ø§ ÙƒØ§Ù† Ø§ÙŠ Ø§Ù„Ù„ÙŠ ÙˆØ±Ø§ Ø§Ù„Ù…ÙˆØ¶ÙˆØ¹ Ù Ø§Ù†Ø§ ÙˆØ§Ø«Ù‚ ÙˆØ§Ø«Ù‚ ÙÙŠÙƒÙŠ Ø§ÙˆÙŠ ÙˆØ«Ù‚ØªÙŠ Ù‡ØªØ·Ù„Ø¹ Ù Ù…Ø­Ù„Ù‡Ø§ Ø¥Ù† ÙÙŠ Ø­Ø§Ø¬Ø© ØºÙ„Ø· ÙˆØ§Ù„Ù„Ù‰ Ø­ØµÙ„ Ø¯Ø§ Ù…Ø´ Ù…Ù† Ø¯Ù…Ø§ØºÙƒ Ù„ÙˆØ­Ø¯Ùƒ Ù…Ù…ÙƒÙ† ÙŠÙƒÙˆÙ† Ø®ÙŠØ± Ù„ÙŠÙ†Ø§ Ø§Ù„Ù„Ù‡ Ø§Ø¹Ù„Ù… Ø¨Ø³ Ø§Ù†Ø§ Ø¹Ø§Ø±Ù Ø§Ù† Ø¯Ø§ Ù…Ø´ Ù‚Ø±Ø§Ø±Ùƒ Ù„ÙˆØ­Ø¯Ùƒ ÙˆØ§Ù†Ø§ Ù…Ù‚Ø¯Ø± Ø¯Ø§ Ø¨Ø³ Ø¹Ø§ÙŠØ² Ø§ÙÙ‡Ù… ÙÙŠ Ø§ÙŠ ØŒ Ø¹ Ø§Ù„Ø¹Ù…ÙˆÙ… ÙØ§ÙƒØ±Ø© Ø²Ø±Ø§Ø± Ø§Ù„ÙˆØ¹Ø¯ Ø§Ù„Ù„ÙŠ ÙƒØ§Ù† Ø¨ÙŠØ·Ù„Ø¹ Ù‚Ù„ÙˆØ¨ ÙƒØªÙŠØ± Ø¯ÙˆØ³Ù†Ø§ Ø¹Ù„ÙŠÙ‡ Ø³ÙˆØ§ ÙˆØ§Ù†Ø§ Ù‡ÙƒÙ…Ù„Ù‡ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ ÙˆÙ‡Ø¹Ù…Ù„ Ø§Ù„Ù„ÙŠ Ø¹Ù„ÙŠØ§ ÙˆØ²ÙŠØ§Ø¯Ø© Ù‡ÙØ¶Ù„ Ø§Ø³Ø¹ÙŠ Ø§Ù†Ùƒ ØªØ¨Ù‚ÙŠ Ù„ÙŠØ§ Ø¯Ø§ÙŠÙ…Ø§ ÙˆÙ‡ÙØ¶Ù„ Ø¨Ø­Ø§ÙˆÙ„ Ø¹Ø´Ø§Ù†Ùƒ ÙˆØ¹Ù„Ø·ÙˆÙ„ Ø­Ø§Ø·Ùƒ Ø§ÙˆØ¯Ø§Ù…ÙŠ ÙˆÙÙŠ Ø¨Ø§Ù„Ù‰ Ùˆ Ù‚Ù„Ø¨ÙŠ ÙˆØ¹Ù…Ø±Ùƒ Ù…Ø§ Ø®Ø±Ø¬ØªÙŠ ÙˆÙ„Ø§ Ø¹Ù…Ø±Ùƒ Ù‡ØªØ®Ø±Ø¬ÙŠ Ù…Ù†Ù‡Ù… Ø§Ø³ØªÙ†ÙŠÙ†ÙŠ ÙˆØ§Ù†Ø§ Ù‚Ø¯Ù‡Ø§ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ ÙˆØ§Ø¯Ø¹ÙŠÙ„ÙŠ ÙƒØªÙŠØ± ÙˆØºÙ„Ø§ÙˆØªÙŠ Ø¹Ù†Ø¯Ùƒ Ø¨Ø­Ø¨Ùƒ Ø§ÙˆÙŠðŸ¥¹ðŸ¤ðŸ¤",
+            'handMsg': "ÙˆØ¯ÙŠ Ù…Ø´ Ø¢Ø®Ø± Ø­Ø§Ø¬Ø© Ø¨ÙŠÙ†Ø§â€¦ Ø¯Ù‡ Ø¥Ø­Ù†Ø§ Ù„Ø³Ù‡ ÙÙŠ Ø£ÙˆÙ„ Ø§Ù„Ø­ÙƒØ§ÙŠØ© ðŸ¤",
+            'hn1Msg': "ÙŠ Ø¹Ù†ÙˆÙˆÙˆÙˆÙˆÙˆÙˆÙˆØ¯ÙŠðŸ‘€ÙƒÙ„ Ø¹Ø§Ù… ÙˆØ§Ù†ØªÙŠ Ø¨Ø®ÙŠØ± ÙˆØ¹Ù‚Ø¨Ø§Ù„ Ù…Ù„ÙŠÙˆÙ† Ø³Ù†Ù‡ Ù ØµØ­Ø© ÙˆØ³Ø¹Ø§Ø¯Ø© ÙŠØ§Ø±Ø¨ ÙˆØ¹Ù‚Ø¨Ø§Ù„ Ù…Ø§ ØªØ­Ù‚Ù‚ÙŠ Ø§Ù„Ù„ÙŠ Ù†ÙØ³Ùƒ ÙŠØ§Ø±Ø¨ ÙˆØ§Ø´ÙˆÙÙƒ Ø§Ø­Ø³Ù† ÙˆØ§Ø­Ø¯Ø© Ù Ø§Ù„Ø¯Ù†ÙŠØ§ ÙƒÙ„Ù‡Ø§ðŸ«¶ðŸ»ðŸ˜Š Ø³Ù†Ø© Ø¬Ø¯ÙŠØ¯Ø© Ø¹Ù„ÙŠÙƒÙŠ ØªÙƒÙˆÙ† Ø§Ø­Ù„Ù‰ ÙˆØ£Ø³Ø¹Ø¯ ÙˆØ§Ø¬Ù…Ù„ Ù…Ù† Ø§Ù„Ù„ÙŠ ÙØ§ØªØª Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ðŸ¤²ðŸ»â™¥ï¸Ø§ÙˆÙ„ Ø¹ÙŠØ¯ Ù…ÙŠÙ„Ø§Ø¯ Ù„ÙŠÙƒÙŠ Ù…Ø¹Ø§ÙŠØ§ ÙˆÙ…Ø´ Ø§Ø®Ø± ÙˆØ§Ø­Ø¯ Ø¨Ø§Ø°Ù† Ø§Ù„Ù„Ù‡ ÙŠØ§Ø±Ø¨ðŸ¥¹ðŸ¤²ðŸ»ðŸ¤ðŸ¤ÙƒÙ„ Ø¹Ø§Ù… ÙˆØ§Ù†ØªÙŠ Ø·ÙŠØ¨Ø© ÙŠ Ø¹Ù†ÙˆÙˆÙˆØ¯Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§ÙŠ ðŸŒšðŸ¤",
+            'hn2Msg': "ÙŠØ§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø§Ø±Ø¨Ø¨ ÙŠ Ø¹Ù†ÙˆÙˆÙˆØ¯ÙŠðŸ¤²ðŸ»ðŸ˜Š"
         };
         text = msgs[type];
         if(type === 'handMsg') { isHand = true; document.getElementById("normalButtons").style.display = "none"; document.getElementById("promiseButtons").style.display = "flex"; }
@@ -209,7 +211,7 @@
     function promiseEffect() {
         for(let i=0; i<60; i++) {
             setTimeout(() => {
-                let h = document.createElement("div"); h.className = "promise-heart"; h.innerHTML = "❤️";
+                let h = document.createElement("div"); h.className = "promise-heart"; h.innerHTML = "â¤ï¸";
                 h.style.left = Math.random() * 100 + "vw";
                 h.style.animationDuration = (Math.random()*2+1.5)+"s";
                 document.body.appendChild(h); setTimeout(() => h.remove(), 3500);
@@ -222,7 +224,7 @@
     function togglePassword() { let p = document.getElementById("password"); p.type = p.type === "password" ? "text" : "password"; }
 
     for(let i=0; i<15; i++){
-        let h = document.createElement("div"); h.className = "heart"; h.innerHTML = "❤️";
+        let h = document.createElement("div"); h.className = "heart"; h.innerHTML = "â¤ï¸";
         h.style.left = Math.random() * 100 + "vw"; h.style.animationDuration = (Math.random()*5+4)+"s";
         document.body.appendChild(h);
     }
